@@ -30,7 +30,7 @@
 ## 🔬 실험 흐름
 
 ```mermaid
-flowchart LR
+flowchart TD
     A([💡 아이디어]) --> B[🧪 실험]
     B --> C{잘 되나요?}
     C -- 네 --> D([🎉 기록하고 공유])
